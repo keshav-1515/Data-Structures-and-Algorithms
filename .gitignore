@@ -1,0 +1,62 @@
+# Compiled binaries, objects, and debug output
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.dll
+*.so
+*.dylib
+*.pdb
+*.ilk
+*.dSYM/
+
+# Build and coverage directories
+build/
+bin/
+out/
+debug/
+release/
+coverage/
+*.gcda
+*.gcno
+
+# Editors and IDEs
+.vscode/
+.idea/
+.vs/
+*.suo
+*.user
+*.code-workspace
+*.swp
+*.swo
+*~
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary and local environment files
+*.tmp
+*.temp
+*.log
+.env
+.env.*
+
+# Python cache files used by local tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Archives and private academic documents
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.doc
+*.docx
+*.pdf
+*.ppt
+*.pptx
