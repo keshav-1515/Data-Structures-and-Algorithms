@@ -98,6 +98,10 @@ Each source file is independently compilable and contains a short approach and c
 | [Job assignment](15-branch-and-bound/job_assignment.c) | Recursive assignment with cost pruning | O(n × n!) upper bound | O(n²) input; O(n) auxiliary | Academic |
 | [Subset sum](15-branch-and-bound/subset_sum.c) | Include/exclude search with sum bounds | O(2ⁿ) worst case | O(n) | AI-assisted practice |
 
+## Case studies
+
+- [Flash-sale queue sharding](case-studies/flash-sale-queue-sharding/README.md) - a conceptual design connecting FIFO queues, hash-based sharding, idempotent workers, atomic inventory reservations, and payment-failure recovery.
+
 ## Compile and run
 
 Use a C11-compatible compiler. From the repository root:
@@ -134,7 +138,7 @@ All 37 C programs were compiled individually with GCC 6.3.0 in C11 mode on 30 No
 
 ## Source provenance
 
-The public repository contains 19 recovered academic C implementations and 18 newly generated AI-assisted practice implementations. Every file identifies its source category in its header. Private assessment documents, books, slide decks, archives, review-only variants, compiled binaries, and duplicate or empty files are excluded. See the [source inventory](docs/source-inventory.md) for the exact classification.
+The public repository contains 19 recovered academic C implementations, 18 newly generated AI-assisted practice implementations, and one sanitized system-design case study. Every C file identifies its source category in its header. Private assessment documents, books, slide decks, archives, review-only variants, compiled binaries, and duplicate or empty files are excluded. See the [source inventory](docs/source-inventory.md) for the exact classification.
 
 ## Learning philosophy
 

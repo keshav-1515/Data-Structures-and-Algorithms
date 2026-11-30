@@ -71,3 +71,7 @@ These programs were created in C for repository completeness after confirmation 
 - Review-only C++ versions of algorithms now represented by clearly labeled C practice programs.
 - Original DOCX, PDF, PPTX, ZIP, textbook, syllabus, screenshot, and operating-systems materials.
 - Compiled executables, temporary files, IDE metadata, and local test artifacts.
+
+## Case-study provenance
+
+[`case-studies/flash-sale-queue-sharding/`](../case-studies/flash-sale-queue-sharding/) is a sanitized conceptual rewrite of the supplied flash-sale case-study material. The architecture was revised to distinguish scaling from correctness: sharded queues provide parallelism, while idempotent processing and an atomic conditional reservation prevent duplicate effects and overselling. The original presentation, generated imagery, personal identifiers, and registration information remain excluded.

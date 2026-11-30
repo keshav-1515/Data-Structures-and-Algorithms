@@ -18,6 +18,7 @@ out/
 debug/
 release/
 coverage/
+tmp/
 *.gcda
 *.gcno
 

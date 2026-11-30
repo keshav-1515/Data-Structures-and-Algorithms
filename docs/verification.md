@@ -24,6 +24,7 @@ Each executable then received a representative standard-input case through an au
 | Recovered implementations with compiler warnings | 1 |
 | Test timeouts | 0 |
 | Compiled artifacts retained in repository | 0 |
+| Case-study Markdown links and SVG structure | Pass |
 
 ## Per-program results
 
