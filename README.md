@@ -27,6 +27,14 @@ A structured collection of standalone C programs covering foundational data stru
 | Backtracking | [`14-backtracking`](14-backtracking/) | 1 | N-Queens |
 | Branch and bound | [`15-branch-and-bound`](15-branch-and-bound/) | 2 | Assignment and subset-sum search |
 
+## LeetCode interview practice
+
+This separate Java section preserves original attempts alongside learned optimisations, with detailed reasoning for later interview revision.
+
+| Problem | Difficulty | Original approach | Optimised approach | Documentation |
+| --- | --- | --- | --- | --- |
+| 11. Container With Most Water | Medium | Brute Force, O(n²) | Two Pointers, O(n) | [Revision guide](leetcode/0011-container-with-most-water/) |
+
 ## Implementations
 
 Each source file is independently compilable and contains a short approach and complexity header. “Academic” means recovered from the supplied assessment archive with the original algorithm retained. “AI-assisted practice” means newly created for this repository and is not presented as independently completed academic work.
